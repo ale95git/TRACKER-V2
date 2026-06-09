@@ -32,9 +32,9 @@
   --r:         12px;
   --r-sm:      8px;
 }
-
+ 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
 html { background: var(--bg); }
 body {
   background: var(--bg);
@@ -50,11 +50,11 @@ body {
     repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(184,255,71,.016) 40px),
     repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(184,255,71,.016) 40px);
 }
-
+ 
 ::-webkit-scrollbar { width: 3px; height: 3px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
-
+ 
 /* ── HEADER ─── */
 header {
   background: rgba(8,12,10,.9);
@@ -113,7 +113,7 @@ header {
 }
 .btn-sm:active { opacity: .6; transform: scale(.95); }
 .btn-sm.danger { border-color: rgba(255,64,64,.25); color: var(--red); }
-
+ 
 /* ── MAIN ─── */
 main {
   padding: 14px 14px 44px;
@@ -123,7 +123,7 @@ main {
   max-width: 700px;
   margin: 0 auto;
 }
-
+ 
 /* ── SECTION LABEL ─── */
 .sec-label {
   display: flex;
@@ -149,7 +149,7 @@ main {
   text-transform: uppercase;
 }
 .sec-line { flex: 1; height: 1px; background: var(--border); }
-
+ 
 /* ── CARD ─── */
 .card {
   background: var(--surface);
@@ -166,7 +166,7 @@ main {
   height: 1px;
   background: linear-gradient(90deg, transparent 0%, rgba(184,255,71,.18) 40%, rgba(184,255,71,.18) 60%, transparent 100%);
 }
-
+ 
 /* ── TIPO SACCHETTO ─── */
 .tipo-grid {
   display: grid;
@@ -224,7 +224,7 @@ main {
   border-bottom: 2px solid #080c0a;
   transform: rotate(-45deg) translateY(-1px);
 }
-
+ 
 /* ── TIMESTAMP BUTTONS ─── */
 .ts-stack { display: flex; flex-direction: column; gap: 9px; }
 .ts-btn {
@@ -256,7 +256,7 @@ main {
   pointer-events: none;
 }
 .ts-btn:active::after { opacity: 1; }
-
+ 
 .ts-btn.start {
   background: linear-gradient(120deg, rgba(184,255,71,.07) 0%, rgba(184,255,71,.02) 100%);
   border-color: rgba(184,255,71,.3);
@@ -275,7 +275,7 @@ main {
 .ts-left { display: flex; flex-direction: column; gap: 3px; text-align: left; pointer-events: none; }
 .ts-tag { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 2px; opacity: .45; text-transform: uppercase; }
 .ts-label { font-size: 15px; font-weight: 700; }
-
+ 
 /* ── MODIFICA 2: Input time stilizzato ─── */
 .ts-clock-wrap {
   position: relative;
@@ -283,7 +283,7 @@ main {
   align-items: center;
   z-index: 1;
 }
-
+ 
 /* L'input nativo è invisibile ma sopra tutto, cattura il tap */
 .ts-time-input {
   position: absolute;
@@ -298,7 +298,7 @@ main {
   background: transparent;
   z-index: 2;
 }
-
+ 
 .ts-clock {
   font-family: 'JetBrains Mono', monospace;
   font-size: 26px;
@@ -325,14 +325,14 @@ main {
   animation: blink 1.8s ease-in-out infinite;
 }
 @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.1} }
-
+ 
 /* ── DURATIONS ─── */
 .dur-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 10px; }
 .dur-box { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 10px 14px; }
 .dur-lbl { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 2px; color: var(--text3); text-transform: uppercase; margin-bottom: 4px; }
 .dur-val { font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 700; color: var(--neon); }
 .dur-val.amber { color: var(--amber); }
-
+ 
 /* ── FIELDS ─── */
 .field { display: flex; flex-direction: column; gap: 6px; }
 .field label { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 2px; color: var(--text3); text-transform: uppercase; }
@@ -370,7 +370,7 @@ main {
   pointer-events: none;
 }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-
+ 
 /* ── SAVE BUTTON ─── */
 .btn-save {
   background: var(--neon);
@@ -404,7 +404,7 @@ main {
 }
 .btn-save:active { transform: scale(.975); box-shadow: none; }
 .btn-save:active::before { left: 160%; }
-
+ 
 /* ── HISTORY ─── */
 .history-card {
   background: var(--surface);
@@ -513,7 +513,7 @@ tbody td {
   font-size: 11px;
   letter-spacing: 2px;
 }
-
+ 
 /* ── TOAST ─── */
 .toast {
   position: fixed;
@@ -537,7 +537,7 @@ tbody td {
 .toast.show { transform: translateX(-50%) translateY(0); }
 .toast.ok   { border-color: rgba(184,255,71,.3); color: var(--neon); }
 .toast.warn { border-color: rgba(255,176,32,.3); color: var(--amber); }
-
+ 
 /* ── BANNER RIPRISTINO SESSIONE ─── */
 .session-banner {
   background: rgba(184,255,71,.06);
@@ -558,7 +558,7 @@ tbody td {
   font-size: 14px;
   color: var(--neon);
 }
-
+ 
 footer {
   text-align: center;
   color: var(--text3);
@@ -568,7 +568,7 @@ footer {
   padding-bottom: 16px;
   text-transform: uppercase;
 }
-
+ 
 /* ── SEZIONE 05: CAUSA SETUP ─── */
 .causa-grid {
   display: grid;
@@ -594,7 +594,7 @@ footer {
   -webkit-tap-highlight-color: transparent;
 }
 .causa-btn:active { transform: scale(.93); }
-
+ 
 /* Colori accent per ogni causa — usiamo variabili inline impostate via style="" */
 .causa-btn.active {
   background: var(--ca-bg, rgba(184,255,71,.07));
@@ -620,7 +620,7 @@ footer {
   text-align: center;
 }
 .causa-btn.active .causa-name { color: var(--ca-color, var(--neon)); }
-
+ 
 /* Tooltip descrizione — visibile solo su hover/focus */
 .causa-sub {
   position: fixed;
@@ -642,7 +642,7 @@ footer {
 }
 .causa-btn:hover .causa-sub,
 .causa-btn:focus .causa-sub { opacity: 1; }
-
+ 
 /* check dot per causa selezionata */
 .causa-check {
   position: absolute;
@@ -653,7 +653,7 @@ footer {
   display: none;
 }
 .causa-btn.active .causa-check { display: block; }
-
+ 
 /* contatore selezioni */
 .causa-counter {
   font-family: 'JetBrains Mono', monospace;
@@ -664,7 +664,7 @@ footer {
   margin-top: 8px;
 }
 .causa-counter span { color: var(--neon2); }
-
+ 
 /* ── SEZIONE 06: VALUTAZIONE SETUP ─── */
 .val-row {
   display: grid;
@@ -717,10 +717,72 @@ footer {
   user-select: none;
 }
 .val-btn.active .val-label { color: var(--vb-color, var(--neon)); }
+/* ── MODALE FULLSCREEN STORICO ─── */
+.fs-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  z-index: 500;
+  flex-direction: column;
+  /* rispetta notch/home indicator */
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.fs-overlay.open { display: flex; }
+ 
+.fs-header {
+  background: rgba(8,12,10,.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+.fs-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  color: var(--text3);
+  text-transform: uppercase;
+}
+.fs-close {
+  background: var(--surface2);
+  border: 1px solid var(--border2);
+  color: var(--text2);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  border-color: rgba(255,64,64,.25);
+  color: var(--red);
+}
+.fs-close:active { opacity: .6; transform: scale(.95); }
+ 
+.fs-body {
+  flex: 1;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+}
+.fs-body table {
+  min-width: 900px;
+  width: 100%;
+}
+/* Nella modale le righe sono leggermente più alte per leggibilità */
+.fs-body tbody td { padding: 11px 14px; font-size: 12px; }
+.fs-body thead th { padding: 11px 14px; font-size: 10px; position: sticky; top: 0; z-index: 2; }
 </style>
 </head>
 <body>
-
+ 
 <header>
   <div class="logo">
     <div class="logo-top">STAMPE·RIA</div>
@@ -733,14 +795,14 @@ footer {
     <button class="btn-sm danger" onclick="clearAll()">✕ All</button>
   </div>
 </header>
-
+ 
 <main>
-
+ 
   <!-- BANNER RIPRISTINO SESSIONE (visibile solo se c'è stato un ripristino) -->
   <div class="session-banner" id="sessionBanner" style="display:none">
     SESSIONE RIPRISTINATA · I TUOI ORARI SONO STATI RECUPERATI
   </div>
-
+ 
   <!-- 01 TIPO -->
   <div>
     <div class="sec-label">
@@ -750,7 +812,7 @@ footer {
     </div>
     <div class="card">
       <div class="tipo-grid">
-
+ 
         <button class="tipo-btn" id="tipo-sacco" onclick="selectTipo('SACCO')">
           <div class="tipo-check"></div>
           <div class="tipo-icon">
@@ -764,7 +826,7 @@ footer {
           </div>
           <div class="tipo-name">Sacco</div>
         </button>
-
+ 
         <button class="tipo-btn" id="tipo-soffietto" onclick="selectTipo('SOFFIETTO')">
           <div class="tipo-check"></div>
           <div class="tipo-icon">
@@ -779,7 +841,7 @@ footer {
           </div>
           <div class="tipo-name">Soffietto</div>
         </button>
-
+ 
         <button class="tipo-btn" id="tipo-fondo" onclick="selectTipo('FONDO')">
           <div class="tipo-check"></div>
           <div class="tipo-icon">
@@ -792,11 +854,11 @@ footer {
           </div>
           <div class="tipo-name">Fondo</div>
         </button>
-
+ 
       </div>
     </div>
   </div>
-
+ 
   <!-- 02 ORARI -->
   <div>
     <div class="sec-label">
@@ -806,7 +868,7 @@ footer {
     </div>
     <div class="card">
       <div class="ts-stack">
-
+ 
         <!-- MODIFICA 2: ogni ts-btn ha un input[type=time] sovrapposto al display -->
         <button class="ts-btn start" onclick="stampTime('start')">
           <div class="ts-left">
@@ -825,7 +887,7 @@ footer {
             <div class="ts-clock neon" id="clk-start">--:--</div>
           </div>
         </button>
-
+ 
         <button class="ts-btn mid" onclick="stampTime('mid')">
           <div class="ts-left">
             <div class="ts-tag">Pulsante 02</div>
@@ -842,7 +904,7 @@ footer {
             <div class="ts-clock amber" id="clk-mid">--:--</div>
           </div>
         </button>
-
+ 
         <button class="ts-btn end" onclick="stampTime('end')">
           <div class="ts-left">
             <div class="ts-tag">Pulsante 03</div>
@@ -859,7 +921,7 @@ footer {
             <div class="ts-clock red" id="clk-end">--:--</div>
           </div>
         </button>
-
+ 
       </div>
       <div class="dur-grid">
         <div class="dur-box">
@@ -873,7 +935,7 @@ footer {
       </div>
     </div>
   </div>
-
+ 
   <!-- 03 DATI -->
   <div>
     <div class="sec-label">
@@ -910,7 +972,13 @@ footer {
             <span class="input-suffix">mt</span>
           </div>
         </div>
-        <div></div>
+        <div class="field">
+          <label>N. Colori</label>
+          <div class="input-wrap">
+            <input type="text" inputmode="numeric" pattern="[0-9]" id="f-colors" placeholder="0" maxlength="1">
+            <span class="input-suffix">col</span>
+          </div>
+        </div>
       </div>
       <div class="field">
         <label>Note</label>
@@ -918,17 +986,17 @@ footer {
       </div>
     </div>
   </div>
-
-  <!-- 05 CAUSA SETUP -->
+ 
+  <!-- 04 CAUSA SETUP -->
   <div>
     <div class="sec-label">
-      <span class="sec-num">05</span>
+      <span class="sec-num">04</span>
       <span class="sec-title">Causa Setup</span>
       <div class="sec-line"></div>
     </div>
     <div class="card">
       <div class="causa-grid">
-
+ 
         <button class="causa-btn" id="causa-MACCHINA"
           style="--ca-color:#ff4040;--ca-bg:rgba(255,64,64,.07);--ca-glow:rgba(255,64,64,.12)"
           onclick="toggleCausa('MACCHINA')">
@@ -937,7 +1005,7 @@ footer {
           <div class="causa-emoji">⚙️</div>
           <div class="causa-name">Macchina</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-BOBINA"
           style="--ca-color:#ffb020;--ca-bg:rgba(255,176,32,.07);--ca-glow:rgba(255,176,32,.12)"
           onclick="toggleCausa('BOBINA')">
@@ -946,7 +1014,7 @@ footer {
           <div class="causa-emoji">🎞️</div>
           <div class="causa-name">Bobina</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-VERNICI"
           style="--ca-color:#ff7a20;--ca-bg:rgba(255,122,32,.07);--ca-glow:rgba(255,122,32,.12)"
           onclick="toggleCausa('VERNICI')">
@@ -955,7 +1023,7 @@ footer {
           <div class="causa-emoji">🫟</div>
           <div class="causa-name">Vernici</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-ATTESA"
           style="--ca-color:#b060ff;--ca-bg:rgba(176,96,255,.07);--ca-glow:rgba(176,96,255,.12)"
           onclick="toggleCausa('ATTESA')">
@@ -964,7 +1032,7 @@ footer {
           <div class="causa-emoji">⏱️</div>
           <div class="causa-name">Attesa Lastre</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-SOGGETTO"
           style="--ca-color:#b8ff47;--ca-bg:rgba(184,255,71,.07);--ca-glow:rgba(184,255,71,.12)"
           onclick="toggleCausa('SOGGETTO')">
@@ -973,7 +1041,7 @@ footer {
           <div class="causa-emoji">⭐️</div>
           <div class="causa-name">Sogg. Nuovo</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-AMBIENTE"
           style="--ca-color:#a0b8a0;--ca-bg:rgba(160,184,160,.07);--ca-glow:rgba(160,184,160,.1)"
           onclick="toggleCausa('AMBIENTE')">
@@ -982,7 +1050,7 @@ footer {
           <div class="causa-emoji">🌡️</div>
           <div class="causa-name">Ambiente</div>
         </button>
-
+ 
         <button class="causa-btn" id="causa-NESSUNA"
           style="--ca-color:#6a7a6a;--ca-bg:rgba(106,122,106,.07);--ca-glow:rgba(106,122,106,.1)"
           onclick="toggleCausa('NESSUNA')">
@@ -991,16 +1059,16 @@ footer {
           <div class="causa-emoji">✅</div>
           <div class="causa-name">Nessuna</div>
         </button>
-
+ 
       </div>
       <div class="causa-counter">Selezionate: <span id="causaCount">0</span></div>
     </div>
   </div>
-
-  <!-- 06 VALUTAZIONE SETUP -->
+ 
+  <!-- 05 VALUTAZIONE SETUP -->
   <div>
     <div class="sec-label">
-      <span class="sec-num">06</span>
+      <span class="sec-num">05</span>
       <span class="sec-title">Valutazione Setup</span>
       <div class="sec-line"></div>
     </div>
@@ -1044,7 +1112,7 @@ footer {
       </div>
     </div>
   </div>
-
+ 
   <!-- SAVE -->
   <button class="btn-save" onclick="saveRecord()">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0">
@@ -1053,42 +1121,71 @@ footer {
     </svg>
     SALVA E NUOVO LAVORO
   </button>
-
-  <!-- 04 STORICO -->
+ 
+  <!-- 06 STORICO -->
   <div>
     <div class="sec-label">
-      <span class="sec-num">04</span>
+      <span class="sec-num">06</span>
       <span class="sec-title">Storico Lavori</span>
       <div class="sec-line"></div>
     </div>
     <div class="history-card">
       <div class="history-hdr">
         <span class="history-hdr-title">Archivio</span>
-        <span class="rec-pill" id="recCount">0 rec</span>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="rec-pill" id="recCount">0 rec</span>
+          <button class="btn-sm" onclick="openFullscreen()" title="Schermo intero" style="padding:5px 10px;font-size:15px;line-height:1">⛶</button>
+        </div>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Data</th><th>Tipo</th><th>Lavoro</th><th>Vel.</th>
+              <th>Data</th><th>Tipo</th><th>Lavoro</th><th>Vel.</th><th>Col.</th>
               <th>Inizio Setup</th><th>Fine Setup</th><th>Fine Prod.</th>
               <th>Mt. Avv.</th><th>Mt. Prod.</th>
               <th>T. Setup</th><th>T. Prod</th><th>Cause</th><th>Val.</th><th>Note</th><th></th>
             </tr>
           </thead>
           <tbody id="historyBody">
-            <tr><td colspan="15"><div class="empty-state">// nessun lavoro registrato //</div></td></tr>
+            <tr><td colspan="16"><div class="empty-state">// nessun lavoro registrato //</div></td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </div>
-
-  <footer>Stamperia Tracker · dati salvati localmente · v2.2</footer>
+ 
+  <footer>Stamperia Tracker · dati salvati localmente · v2.3</footer>
 </main>
-
+ 
 <div class="toast" id="toast"></div>
-
+ 
+<!-- MODALE FULLSCREEN STORICO -->
+<div class="fs-overlay" id="fsOverlay">
+  <div class="fs-header">
+    <div>
+      <span class="fs-title">Storico Lavori</span>
+      <span class="rec-pill" id="fsRecCount" style="margin-left:10px">0 rec</span>
+    </div>
+    <button class="fs-close" onclick="closeFullscreen()">✕ Chiudi</button>
+  </div>
+  <div class="fs-body">
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th><th>Tipo</th><th>Lavoro</th><th>Vel.</th><th>Col.</th>
+          <th>Inizio Setup</th><th>Fine Setup</th><th>Fine Prod.</th>
+          <th>Mt. Avv.</th><th>Mt. Prod.</th>
+          <th>T. Setup</th><th>T. Prod</th><th>Cause</th><th>Val.</th><th>Note</th><th></th>
+        </tr>
+      </thead>
+      <tbody id="fsHistoryBody">
+        <tr><td colspan="16"><div class="empty-state">// nessun lavoro registrato //</div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+ 
 <script>
 /* ── STATO GLOBALE ──────────────────────────────────────────── */
 // ts memorizza i timestamp come ISO string per la persistenza
@@ -1097,7 +1194,7 @@ let currentTipo = null;
 let selectedCause = [];   // max 2 elementi
 let currentVal = null;    // 1-5 oppure null
 let records = JSON.parse(localStorage.getItem('stamperia_v2') || '[]');
-
+ 
 /* ── MODIFICA 1: orologio senza secondi ─── */
 function updateClock() {
   document.getElementById('liveClock').textContent =
@@ -1105,10 +1202,10 @@ function updateClock() {
 }
 setInterval(updateClock, 10000); // aggiorna ogni 10s: meno batteria, niente secondi
 updateClock();
-
+ 
 /* ── MODIFICA 3: PERSISTENZA STATO SESSIONE ─────────────────── */
 const SESSION_KEY = 'stamperia_session_v2';
-
+ 
 function saveSession() {
   // Converte le Date in ISO string per il JSON
   const session = {
@@ -1123,18 +1220,18 @@ function saveSession() {
   };
   localStorage.setItem(SESSION_KEY, JSON.stringify(session));
 }
-
+ 
 function clearSession() {
   localStorage.removeItem(SESSION_KEY);
 }
-
+ 
 function restoreSession() {
   const raw = localStorage.getItem(SESSION_KEY);
   if (!raw) return false;
-
+ 
   try {
     const session = JSON.parse(raw);
-
+ 
     // Ripristina i timestamp come oggetti Date
     ts.start = session.ts.start ? new Date(session.ts.start) : null;
     ts.mid   = session.ts.mid   ? new Date(session.ts.mid)   : null;
@@ -1142,7 +1239,7 @@ function restoreSession() {
     currentTipo = session.currentTipo || null;
     selectedCause = Array.isArray(session.selectedCause) ? session.selectedCause : [];
     currentVal = session.currentVal || null;
-
+ 
     // Aggiorna l'UI con i dati recuperati
     const keys = ['start', 'mid', 'end'];
     let hasData = false;
@@ -1158,26 +1255,26 @@ function restoreSession() {
         inp.value = ts[k].toTimeString().slice(0,5);
       }
     });
-
+ 
     if (currentTipo) {
       ['SACCO','SOFFIETTO','FONDO'].forEach(t =>
         document.getElementById('tipo-' + t.toLowerCase())
           .classList.toggle('active', t === currentTipo));
     }
-
+ 
     // Ripristina cause
     selectedCause.forEach(c => {
       const btn = document.getElementById('causa-' + c);
       if (btn) btn.classList.add('active');
     });
     document.getElementById('causaCount').textContent = selectedCause.length;
-
+ 
     // Ripristina valutazione
     if (currentVal) {
       const vBtn = document.getElementById('val-' + currentVal);
       if (vBtn) vBtn.classList.add('active');
     }
-
+ 
     updateDurations();
     return hasData || selectedCause.length > 0 || currentVal !== null || currentTipo !== null;
   } catch(e) {
@@ -1185,7 +1282,7 @@ function restoreSession() {
     return false;
   }
 }
-
+ 
 /* ── TIPO SACCHETTO ─── */
 function selectTipo(tipo) {
   currentTipo = tipo;
@@ -1194,10 +1291,10 @@ function selectTipo(tipo) {
   if (navigator.vibrate) navigator.vibrate(28);
   saveSession(); // MODIFICA 3: persisti subito
 }
-
+ 
 /* ── SEZIONE 05: CAUSA SETUP ─── */
 const CAUSE_KEYS = ['MACCHINA','BOBINA','VERNICI','ATTESA','SOGGETTO','AMBIENTE','NESSUNA'];
-
+ 
 function toggleCausa(causa) {
   const idx = selectedCause.indexOf(causa);
   if (idx >= 0) {
@@ -1213,7 +1310,7 @@ function toggleCausa(causa) {
   if (navigator.vibrate) navigator.vibrate(28);
   saveSession();
 }
-
+ 
 /* ── SEZIONE 06: VALUTAZIONE SETUP ─── */
 function selectVal(n) {
   // deseleziona precedente
@@ -1228,7 +1325,7 @@ function selectVal(n) {
   if (navigator.vibrate) navigator.vibrate(28);
   saveSession();
 }
-
+ 
 /* ── TIMESTAMP: tap sul pulsante (ora attuale) ─── */
 function stampTime(key) {
   ts[key] = new Date();
@@ -1248,30 +1345,30 @@ function stampTime(key) {
     key === 'end' ? 'warn' : 'ok'
   );
 }
-
+ 
 /* ── MODIFICA 2: tap sull'orario → picker nativo → correzione manuale ─── */
 function manualTime(key, value) {
   // value è nel formato "HH:mm" dal picker nativo
   if (!value) return;
-
+ 
   const [hh, mm] = value.split(':').map(Number);
-
+ 
   // Costruiamo una Date con data odierna + ora selezionata
   const d = new Date();
   d.setHours(hh, mm, 0, 0);
   ts[key] = d;
-
+ 
   const hhmm = d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
   const el = document.getElementById('clk-' + key);
   el.textContent = hhmm;
   el.classList.add('set');
-
+ 
   if (navigator.vibrate) navigator.vibrate(28);
   updateDurations();
   saveSession(); // MODIFICA 3
   showToast('✎ Orario corretto: ' + hhmm, 'ok');
 }
-
+ 
 /* ── CALCOLO DURATE ─── */
 function fmtDiff(a, b) {
   if (!a || !b) return '--:--';
@@ -1280,24 +1377,25 @@ function fmtDiff(a, b) {
   const m = Math.floor((diff % 3600) / 60);
   return (h > 0 ? h + 'h ' : '') + String(m).padStart(2, '0') + 'min';
 }
-
+ 
 function updateDurations() {
   document.getElementById('dur-setup').textContent = fmtDiff(ts.start, ts.mid);
   document.getElementById('dur-prod').textContent  = fmtDiff(ts.mid,   ts.end);
 }
-
+ 
 /* ── SALVA RECORD ─── */
 function saveRecord() {
-  const job   = document.getElementById('f-job').value.trim();
-  const speed = document.getElementById('f-speed').value.trim();
-  const mst   = document.getElementById('f-mstart').value.trim();
-  const mprod = document.getElementById('f-mprod').value.trim();
-  const notes = document.getElementById('f-notes').value.trim();
-
+  const job    = document.getElementById('f-job').value.trim();
+  const speed  = document.getElementById('f-speed').value.trim();
+  const mst    = document.getElementById('f-mstart').value.trim();
+  const mprod  = document.getElementById('f-mprod').value.trim();
+  const colors = document.getElementById('f-colors').value.trim();
+  const notes  = document.getElementById('f-notes').value.trim();
+ 
   if (!job && !ts.start && !ts.mid && !ts.end && !speed && !mst && !mprod && !currentTipo) {
     showToast('⚠ Nessun dato da salvare', 'warn'); return;
   }
-
+ 
   const fmt = d => d ? d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' }) : '';
   const rec = {
     id: Date.now(),
@@ -1305,18 +1403,19 @@ function saveRecord() {
     tipo: currentTipo || '—',
     job: job || '—',
     speed: speed ? speed + ' mt/min' : '—',
+    colors: colors || '—',
     tStart: fmt(ts.start), tMid: fmt(ts.mid), tEnd: fmt(ts.end),
     mStart: mst || '—', mProd: mprod || '—',
     dSetup: fmtDiff(ts.start, ts.mid),
     dProd:  fmtDiff(ts.mid, ts.end),
-    cause: selectedCause.slice(),   // array di stringhe, es. ["MACCHINA","BOBINA"]
-    valutazione: currentVal,        // numero 1-5 oppure null
+    cause: selectedCause.slice(),
+    valutazione: currentVal,
     notes: notes || ''
   };
-
+ 
   records.unshift(rec);
   localStorage.setItem('stamperia_v2', JSON.stringify(records));
-
+ 
   const savedEnd = ts.end;
   resetForm(); // MODIFICA 3: il reset cancella la sessione
   
@@ -1330,18 +1429,18 @@ function saveRecord() {
     document.getElementById('inp-start').value = savedEnd.toTimeString().slice(0,5);
     saveSession(); // persisti il nuovo stato parziale
   }
-
+ 
   renderTable();
   showToast('✓ Lavoro salvato', 'ok');
 }
-
+ 
 /* ── RESET FORM ─── */
 function resetForm() {
   ts = { start: null, mid: null, end: null };
   currentTipo = null;
   selectedCause = [];
   currentVal = null;
-
+ 
   ['SACCO','SOFFIETTO','FONDO'].forEach(t =>
     document.getElementById('tipo-' + t.toLowerCase()).classList.remove('active'));
   ['start','mid','end'].forEach(k => {
@@ -1352,40 +1451,35 @@ function resetForm() {
   });
   document.getElementById('dur-setup').textContent = '--:--';
   document.getElementById('dur-prod').textContent  = '--:--';
-  ['f-job','f-speed','f-mstart','f-mprod','f-notes'].forEach(id =>
+  ['f-job','f-speed','f-mstart','f-mprod','f-colors','f-notes'].forEach(id =>
     document.getElementById(id).value = '');
-
+ 
   // Reset cause
   CAUSE_KEYS.forEach(c => document.getElementById('causa-' + c).classList.remove('active'));
   document.getElementById('causaCount').textContent = '0';
-
+ 
   // Reset valutazione
   [1,2,3,4,5].forEach(n => document.getElementById('val-' + n).classList.remove('active'));
-
+ 
   clearSession(); // MODIFICA 3: cancella la sessione al reset
 }
-
+ 
 /* ── MAPPE EMOJI PER CAUSE E VALUTAZIONI ─── */
 const CAUSA_EMOJI = {
   MACCHINA: '⚙️', BOBINA: '🎞️', VERNICI: '🫟',
   ATTESA: '⏱️', SOGGETTO: '⭐️', AMBIENTE: '🌡️', NESSUNA: '✅'
 };
 const VAL_EMOJI = { 1:'😤', 2:'😕', 3:'😐', 4:'🙂', 5:'😎' };
-
+ 
 /* ── RENDER TABELLA STORICO ─── */
-function renderTable() {
-  const tbody = document.getElementById('historyBody');
-  document.getElementById('recCount').textContent = records.length + ' rec';
-  if (!records.length) {
-    tbody.innerHTML = '<tr><td colspan="15"><div class="empty-state">// nessun lavoro registrato //</div></td></tr>';
-    return;
+function buildRows(data) {
+  if (!data.length) {
+    return '<tr><td colspan="16"><div class="empty-state">// nessun lavoro registrato //</div></td></tr>';
   }
-  tbody.innerHTML = records.map(r => {
-    // Causa: mostra le emoji delle cause, oppure "—" per record vecchi
+  return data.map(r => {
     const causeStr = (Array.isArray(r.cause) && r.cause.length)
       ? r.cause.map(c => CAUSA_EMOJI[c] || c).join(' ')
       : '—';
-    // Valutazione: mostra numero + emoji, oppure "—"
     const valStr = r.valutazione
       ? r.valutazione + ' ' + (VAL_EMOJI[r.valutazione] || '')
       : '—';
@@ -1395,6 +1489,7 @@ function renderTable() {
       <td><span class="td-tipo">${r.tipo}</span></td>
       <td class="td-job">${r.job}</td>
       <td>${r.speed}</td>
+      <td>${r.colors || '—'}</td>
       <td>${r.tStart||'—'}</td><td>${r.tMid||'—'}</td><td>${r.tEnd||'—'}</td>
       <td>${r.mStart}</td><td>${r.mProd}</td>
       <td><span class="badge-time">${r.dSetup}</span></td>
@@ -1406,14 +1501,38 @@ function renderTable() {
     </tr>`;
   }).join('');
 }
-
+ 
+function renderTable() {
+  document.getElementById('recCount').textContent = records.length + ' rec';
+  document.getElementById('historyBody').innerHTML = buildRows(records);
+}
+ 
+/* ── FULLSCREEN STORICO ─── */
+function openFullscreen() {
+  document.getElementById('fsRecCount').textContent = records.length + ' rec';
+  document.getElementById('fsHistoryBody').innerHTML = buildRows(records);
+  document.getElementById('fsOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+ 
+function closeFullscreen() {
+  document.getElementById('fsOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+ 
 function deleteRecord(id) {
   if (!confirm('Eliminare questo record?')) return;
   records = records.filter(r => r.id !== id);
   localStorage.setItem('stamperia_v2', JSON.stringify(records));
   renderTable();
+  // aggiorna fullscreen se aperto
+  const fs = document.getElementById('fsOverlay');
+  if (fs.classList.contains('open')) {
+    document.getElementById('fsRecCount').textContent = records.length + ' rec';
+    document.getElementById('fsHistoryBody').innerHTML = buildRows(records);
+  }
 }
-
+ 
 function clearAll() {
   if (!confirm('Eliminare TUTTI i record?\nL\'operazione non è reversibile.')) return;
   records = [];
@@ -1421,7 +1540,7 @@ function clearAll() {
   renderTable();
   showToast('Archivio cancellato', 'warn');
 }
-
+ 
 /* ── TOAST ─── */
 let toastTmr;
 function showToast(msg, type='') {
@@ -1431,11 +1550,11 @@ function showToast(msg, type='') {
   clearTimeout(toastTmr);
   toastTmr = setTimeout(() => el.classList.remove('show'), 2200);
 }
-
+ 
 /* ── INIT ─── */
 window.addEventListener('load', () => {
   renderTable();
-
+ 
   // MODIFICA 3: ripristina la sessione al caricamento
   const restored = restoreSession();
   if (restored) {
@@ -1444,13 +1563,13 @@ window.addEventListener('load', () => {
       document.getElementById('sessionBanner').style.display = 'none';
     }, 4000);
   }
-
+ 
   // Posizionamento dinamico tooltip causa-sub
   // position:fixed richiede coordinate calcolate al momento dell'hover
   document.querySelectorAll('.causa-btn').forEach(btn => {
     const tip = btn.querySelector('.causa-sub');
     if (!tip) return;
-
+ 
     function positionTip() {
       const r = btn.getBoundingClientRect();
       // Centra sopra il bottone
@@ -1462,7 +1581,7 @@ window.addEventListener('load', () => {
       tip.style.left = left + 'px';
       tip.style.top  = top  + 'px';
     }
-
+ 
     btn.addEventListener('mouseenter', positionTip);
     btn.addEventListener('focus',      positionTip);
     // Touch: al touchstart mostra e posiziona, poi nasconde dopo 1.8s
@@ -1476,3 +1595,4 @@ window.addEventListener('load', () => {
 </script>
 </body>
 </html>
+ 
